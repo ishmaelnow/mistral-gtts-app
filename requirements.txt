@@ -1,0 +1,9 @@
+numpy
+faiss-cpu
+tensorflow
+tensorflow-hub
+scikit-learn
+openai            # NEW – for LLM calls
+python-dotenv     # NEW – to load .env
+pandas
+gradio
